@@ -86,7 +86,7 @@ def embed(site, data, item_id, kind, label, text):
         "description": desc[:4000],
         "color": COLORS[kind],
         "fields": fields,
-        "footer": {"text": "써 봤다면 👍 / 별로면 👎 를 눌러 주세요"},
+        "footer": {"text": "마음에 들거나 써 볼 만하면 👍 · 별로면 👎 (봇이 미리 단 1개는 누르기 쉽게 하려는 것)"},
     }
 
 
