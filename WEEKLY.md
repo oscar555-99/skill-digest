@@ -6,7 +6,7 @@
 ## 0. 준비
 
 - 오늘 날짜(한국 시간)를 `TODAY`로 둔다.
-- 환경변수 `DISCORD_BOT_TOKEN`, `DISCORD_CHANNEL_ID`, `SITE_URL`이 있는지 확인한다. 없으면 디스코드 단계만 건너뛰고 끝에 그 사실을 보고한다.
+- 디스코드 토큰은 환경의 Network secrets가 `discord.com` 요청에 자동으로 붙여 준다. 그래서 환경변수에 토큰이 없어도 정상이다. 먼저 `python3 scripts/discord.py check`로 연결을 확인하고, 실패하면 디스코드 단계만 건너뛴 뒤 끝에 그 사실과 오류를 보고한다.
 - `data/discord_log.json`에 `TODAY`로부터 6일 이내 날짜의 호가 이미 있으면, 1단계(반응 읽기)만 하고 커밋·푸시한 뒤 끝낸다. 같은 주에 두 번 보내지 않기 위해서다.
 
 ## 1. 지난 반응 읽기
@@ -69,12 +69,12 @@ python3 scripts/fetch_stats.py
 
 ```bash
 python3 scripts/build.py
-git add -A && git commit -m "TODAY 주간 호" && git push
+git add -A && git commit -m "TODAY 주간 호" && git push origin HEAD:main
 python3 scripts/discord.py send
-git add data/discord_log.json && git commit -m "TODAY 디스코드 발송 기록" && git push
+git add data/discord_log.json && git commit -m "TODAY 디스코드 발송 기록" && git push origin HEAD:main
 ```
 
-푸시가 끝나야 웹페이지(GitHub Pages)가 1~2분 뒤 갱신된다. 디스코드는 웹페이지 갱신을 기다리지 않아도 된다.
+반드시 `main` 브랜치에 직접 푸시한다(웹페이지가 main에서 배포됨). 다른 브랜치나 PR을 만들지 않는다. 푸시가 끝나야 웹페이지(GitHub Pages)가 1~2분 뒤 갱신된다. 디스코드는 웹페이지 갱신을 기다리지 않아도 된다.
 
 ## 7. 보고
 

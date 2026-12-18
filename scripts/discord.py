@@ -1,9 +1,11 @@
 """디스코드 봇으로 주간 호를 보내고, 카드에 달린 👍/👎 반응을 읽어 옵니다.
 
-환경변수 (비밀값은 저장소에 넣지 말고 예약 작업의 비밀 설정에 넣으세요)
-  DISCORD_BOT_TOKEN   디스코드 봇 토큰
-  DISCORD_CHANNEL_ID  알림을 받을 채널 ID
-  SITE_URL            추천서 웹페이지 주소 (예: https://아이디.github.io/skill-digest/)
+환경변수
+  DISCORD_BOT_TOKEN   디스코드 봇 토큰. 내 맥에서는 .env에 있음.
+                      클라우드 예약 작업에서는 비워 둠: 환경의 "Network secrets"가 discord.com 요청에
+                      Authorization: Bot <토큰> 헤더를 붙여 주므로 토큰이 세션 안에 들어오지 않음.
+  DISCORD_CHANNEL_ID  알림 채널 ID (기본값: 스킬 알림 서버의 #스킬-소식)
+  SITE_URL            추천서 웹페이지 주소 (기본값: https://oscar555-99.github.io/skill-digest/)
 
 사용법
   python3 scripts/discord.py send [--dry-run]   최신 호를 채널에 보냄 (이미 보낸 호는 건너뜀)
@@ -23,6 +25,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 LOG = ROOT / "data/discord_log.json"
 API = "https://discord.com/api/v10"
 LIKE, DISLIKE = "👍", "👎"
+DEFAULT_CHANNEL = "1583320000414879824"
+DEFAULT_SITE = "https://oscar555-99.github.io/skill-digest/"
 COLORS = {"top": 0x2563EB, "job": 0xDC2626, "news": 0x0E7490, "gem": 0x6D28D9}
 
 
@@ -33,12 +37,17 @@ def env(name):
     return v
 
 
+def channel():
+    return os.environ.get("DISCORD_CHANNEL_ID", "").strip() or DEFAULT_CHANNEL
+
+
 def call(method, path, body=None):
-    req = urllib.request.Request(API + path, method=method, headers={
-        "Authorization": "Bot " + env("DISCORD_BOT_TOKEN"),
-        "Content-Type": "application/json",
-        "User-Agent": "DiscordBot (https://github.com, 1.0)",
-    }, data=json.dumps(body).encode() if body is not None else None)
+    headers = {"Content-Type": "application/json", "User-Agent": "DiscordBot (https://github.com, 1.0)"}
+    token = os.environ.get("DISCORD_BOT_TOKEN", "").strip()
+    if token:  # 없으면 클라우드 환경의 Network secret이 헤더를 붙여 줌
+        headers["Authorization"] = "Bot " + token
+    req = urllib.request.Request(API + path, method=method, headers=headers,
+                                 data=json.dumps(body).encode() if body is not None else None)
     for _ in range(5):
         try:
             with urllib.request.urlopen(req) as r:
@@ -49,6 +58,8 @@ def call(method, path, body=None):
             if e.code == 429:
                 time.sleep(float(json.loads(e.read() or b"{}").get("retry_after", 2)) + 0.2)
                 continue
+            if e.code == 401:
+                sys.exit("디스코드가 401(인증 실패)을 돌려줬어요. 맥에서는 .env의 토큰을, 클라우드에서는 환경의 Network secrets(discord.com, Authorization, 접두어 'Bot ')를 확인하세요.")
             sys.exit(f"디스코드 API 오류 {e.code} ({method} {path}): {e.read().decode(errors='replace')[:300]}")
     sys.exit("디스코드가 계속 너무 많은 요청이라고 해요. 잠시 뒤에 다시 실행하세요.")
 
@@ -107,7 +118,7 @@ def build_messages(site, data, issue):
 def send(dry):
     data = load_data()
     issue = data["issues"][0]
-    site = os.environ.get("SITE_URL", "https://example.github.io/skill-digest/").rstrip("/") + "/"
+    site = (os.environ.get("SITE_URL", "").strip() or DEFAULT_SITE).rstrip("/") + "/"
     log = json.loads(LOG.read_text()) if LOG.exists() else {}
     if issue["date"] in log and not dry:
         print(f"{issue['date']} 호는 이미 보냈어요. 건너뜁니다.")
@@ -116,7 +127,7 @@ def send(dry):
     if dry:
         print(json.dumps([{k: v for k, v in m.items() if k != "item"} for m in msgs], ensure_ascii=False, indent=1))
         return
-    cid = env("DISCORD_CHANNEL_ID")
+    cid = channel()
     sent = []
     for m in msgs:
         body = {k: v for k, v in m.items() if k != "item"}
@@ -134,7 +145,7 @@ def reactions():
     if not LOG.exists():
         print("아직 보낸 메시지가 없어요.")
         return
-    cid = env("DISCORD_CHANNEL_ID")
+    cid = channel()
     me = call("GET", "/users/@me")["id"]
     log = json.loads(LOG.read_text())
     votes = {}
@@ -157,7 +168,7 @@ def reactions():
 
 def check():
     me = call("GET", "/users/@me")
-    ch = call("GET", f"/channels/{env('DISCORD_CHANNEL_ID')}")
+    ch = call("GET", f"/channels/{channel()}")
     print(f"봇 '{me['username']}' 연결 확인, 채널 '#{ch.get('name')}' 접근 가능")
 
 
