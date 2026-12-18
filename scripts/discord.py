@@ -65,7 +65,8 @@ def item_link(site, data, item_id):
             for p in s["picks"]:
                 if p["item"] == item_id and (best is None or (best[2].get("cross") and not p.get("cross")) or p["score"] > best[2]["score"]):
                     best = (c["id"], s["id"], p)
-    return f"{site}#/c/{best[0]}/{best[1]}/{item_id}" if best else site
+    # ?me=1: 디스코드는 나만 보는 채널이라, 여기서 링크를 열면 그 브라우저가 자동으로 운영자 모드가 됨
+    return f"{site}?me=1#/c/{best[0]}/{best[1]}/{item_id}" if best else site + "?me=1"
 
 
 def embed(site, data, item_id, kind, label, text):
@@ -90,7 +91,7 @@ def embed(site, data, item_id, kind, label, text):
 
 
 def build_messages(site, data, issue):
-    msgs = [{"content": f"📬 **{issue['date']} 주간 AI 스킬 소식**\n{issue['title']}\n{issue['intro']}\n전체 보기: {site}", "item": None}]
+    msgs = [{"content": f"📬 **{issue['date']} 주간 AI 스킬 소식**\n{issue['title']}\n{issue['intro']}\n전체 보기: {site}?me=1", "item": None}]
     for i, iid in enumerate(issue["top"], 1):
         msgs.append({"item": iid, "embeds": [embed(site, data, iid, "top", f"🔥 이번 주 TOP {i}", data["items"][iid]["oneline"])]})
     jp = issue["jobpick"]

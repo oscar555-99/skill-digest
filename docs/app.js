@@ -43,6 +43,11 @@
   /* ---------- 내 표시 (방문자 브라우저마다 따로 저장) ---------- */
   var STORE = "skillDigest.marks";
   var OWNER = "skillDigest.owner";
+  // 운영자 모드 켜기: 주소에 ?me=1 (디스코드 링크에 자동으로 붙음) 또는 #/me
+  if (/[?&]me=1\b/.test(location.search)) {
+    localStorage.setItem(OWNER, "1");
+    history.replaceState(null, "", location.pathname + location.hash);
+  }
   if (/^#\/?me\b/.test(location.hash)) { localStorage.setItem(OWNER, "1"); location.replace("#/issue"); }
   var isOwner = localStorage.getItem(OWNER) === "1";
   var local = {};
