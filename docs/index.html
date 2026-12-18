@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>주간 AI 스킬 추천서</title>
+<meta name="description" content="깃허브의 AI 스킬을 매주 골라서 한국어로 소개하는 추천서. 취준생 칸 포함.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="#/issue"><span class="logo"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg></span>주간 AI 스킬 추천서</a>
+    <span class="updated" id="updated"></span>
+  </div>
+  <div class="wrap search">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+    <input id="q" type="search" placeholder="스킬 검색 (예: 자소서, 면접, PPT)" autocomplete="off" aria-label="스킬 검색">
+  </div>
+  <nav class="tabs" id="tabs" aria-label="카테고리"></nav>
+</header>
+
+<main class="wrap" id="main" tabindex="-1"></main>
+
+<footer class="wrap foot">
+  <details>
+    <summary>점수는 어떻게 매기나요?</summary>
+    <ul>
+      <li><b>Claude 평가 50%</b>: README와 구성을 읽고 지시가 명확한지, 그 용도에 실제로 쓸모 있는지 평가해요. 취준생 칸은 한국 취준에 바로 쓸 수 있는지도 반영해요.</li>
+      <li><b>실사용 신호 30%</b>: 깃허브 스타 수(로그 척도). 한국 전용 스킬은 시장 크기가 달라서 한국 전용 스킬끼리 비교해요.</li>
+      <li><b>관리 상태 20%</b>: 최근 업데이트. 30일 이내면 만점, 반년 넘게 멈췄으면 크게 깎여요.</li>
+      <li>"이렇게도 활용해 보세요"는 다른 용도로 만든 스킬을 이 목적에 쓰는 요령이라 순위와 따로 보여 줘요.</li>
+    </ul>
+    <p class="muted">Claude 평가는 각 저장소의 README와 공개 정보를 기준으로 했고, 스킬 파일을 한 줄씩 감사한 것은 아니에요. 설치 전에는 원본을 한 번 확인하고, 여러 개를 설치할 땐 SkillSpector로 보안 검사를 해 주세요.</p>
+  </details>
+  <details>
+    <summary>설치됨, 좋아요 표시는 어떻게 하나요?</summary>
+    <p>카드의 <b>자세히 보기 → 내 표시</b>에서 "설치함", "좋아요", "별로"를 누르면 돼요. 표시는 지금 쓰는 브라우저에만 저장되고, 다른 사람에게는 보이지 않아요. 그래서 이 링크를 친구에게 그대로 보내도 친구는 자기 표시만 보게 돼요.</p>
+  </details>
+  <p class="muted">별 개수와 업데이트 날짜는 GitHub API 기준이에요. 설치 수와 급상승 순위는 skills.sh, hotskills.dev 자료를 참고했어요.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
