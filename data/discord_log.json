@@ -28,5 +28,39 @@
    "message_id": "1583322230648209419",
    "item": "skillspector"
   }
+ ],
+ "2026-12-27": [
+  {
+   "message_id": "1586702326691930153",
+   "item": "cinetic"
+  },
+  {
+   "message_id": "1586702336175243405",
+   "item": "prompt-agent-eng"
+  },
+  {
+   "message_id": "1586702344773701845",
+   "item": "blender-anything"
+  },
+  {
+   "message_id": "1586702353325883413",
+   "item": "mock-interview"
+  },
+  {
+   "message_id": "1586702361420763279",
+   "item": "job-compass"
+  },
+  {
+   "message_id": "1586702369817895070",
+   "item": "popost"
+  },
+  {
+   "message_id": "1586702379208810609",
+   "item": "hire-your-mck"
+  },
+  {
+   "message_id": "1586702390034305035",
+   "item": "last30days"
+  }
  ]
 }
