@@ -1,8 +1,8 @@
 {
  "career-ops-hq/career-ops": {
-  "stars": 89209,
+  "stars": 90900,
   "forks": 16193,
-  "pushed": "2026-12-18",
+  "pushed": "2026-12-27",
   "created": "2026-04-04",
   "desc": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
   "lic": "MIT",
@@ -10,7 +10,7 @@
   "full": "career-ops-hq/career-ops"
  },
  "thesun4sky/jobstack": {
-  "stars": 255,
+  "stars": 257,
   "forks": 28,
   "pushed": "2026-11-10",
   "created": "2026-03-29",
@@ -33,7 +33,7 @@
   "error": "HTTP Error 404: Not Found"
  },
  "Paramchoudhary/ResumeSkills": {
-  "stars": 3671,
+  "stars": 3767,
   "forks": 300,
   "pushed": "2026-06-19",
   "created": "2026-01-30",
@@ -53,7 +53,7 @@
   "full": "proficientlyjobs/proficiently-claude-skills"
  },
  "noamseg/interview-coach-skill": {
-  "stars": 2642,
+  "stars": 2664,
   "forks": 390,
   "pushed": "2026-05-29",
   "created": "2026-01-31",
@@ -85,7 +85,7 @@
  "PJW2004/job-search-mcp": {
   "stars": 3,
   "forks": 1,
-  "pushed": "2026-03-18",
+  "pushed": "2026-03-19",
   "created": "2026-01-16",
   "desc": "채용 플랫폼에서 회사명으로 채용공고를 검색하는 MCP 서버",
   "lic": "MIT",
@@ -135,7 +135,7 @@
  "MadsLorentzen/ai-job-search": {
   "stars": 76431,
   "forks": 24092,
-  "pushed": "2026-12-16",
+  "pushed": "2026-12-25",
   "created": "2026-03-18",
   "desc": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
   "lic": "MIT",
@@ -143,9 +143,9 @@
   "full": "ai-job-search-dev/ai-job-search"
  },
  "mattpocock/skills": {
-  "stars": 350904,
+  "stars": 358243,
   "forks": 29749,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-23",
   "created": "2026-02-03",
   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
   "lic": "MIT",
@@ -153,7 +153,7 @@
   "full": "mattpocock/skills"
  },
  "obra/superpowers": {
-  "stars": 339819,
+  "stars": 344257,
   "forks": 30258,
   "pushed": "2026-12-18",
   "created": "2025-10-09",
@@ -163,9 +163,9 @@
   "full": "obra/superpowers"
  },
  "anthropics/skills": {
-  "stars": 209100,
+  "stars": 212635,
   "forks": 24477,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-22",
   "created": "2025-09-22",
   "desc": "Public repository for Agent Skills",
   "lic": null,
@@ -173,9 +173,9 @@
   "full": "anthropics/skills"
  },
  "affaan-m/ECC": {
-  "stars": 324392,
+  "stars": 329968,
   "forks": 47426,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-23",
   "created": "2026-01-18",
   "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
   "lic": "MIT",
@@ -183,7 +183,7 @@
   "full": "affaan-m/ECC"
  },
  "multica-ai/andrej-karpathy-skills": {
-  "stars": 241758,
+  "stars": 243374,
   "forks": 24059,
   "pushed": "2026-04-20",
   "created": "2026-01-27",
@@ -193,7 +193,7 @@
   "full": "multica-ai/andrej-karpathy-skills"
  },
  "DietrichGebert/ponytail": {
-  "stars": 215456,
+  "stars": 220226,
   "forks": 12633,
   "pushed": "2026-12-14",
   "created": "2026-06-12",
@@ -203,9 +203,9 @@
   "full": "DietrichGebert/ponytail"
  },
  "nextlevelbuilder/ui-ux-pro-max-skill": {
-  "stars": 165000,
+  "stars": 173412,
   "forks": 17300,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-27",
   "created": "2025-11-30",
   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
   "lic": "MIT",
@@ -213,9 +213,9 @@
   "full": "nextlevelbuilder/ui-ux-pro-max-skill"
  },
  "garrytan/gstack": {
-  "stars": 144673,
+  "stars": 145980,
   "forks": 21456,
-  "pushed": "2026-12-18",
+  "pushed": "2026-12-27",
   "created": "2026-03-11",
   "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
   "lic": "MIT",
@@ -223,9 +223,9 @@
   "full": "garrytan/gstack"
  },
  "Leonxlnx/taste-skill": {
-  "stars": 130429,
+  "stars": 134001,
   "forks": 8851,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-26",
   "created": "2026-02-19",
   "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
   "lic": "MIT",
@@ -233,9 +233,9 @@
   "full": "Leonxlnx/taste-skill"
  },
  "pbakaus/impeccable": {
-  "stars": 127793,
+  "stars": 131425,
   "forks": 7793,
-  "pushed": "2026-12-18",
+  "pushed": "2026-12-27",
   "created": "2025-11-16",
   "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
   "lic": "Apache-2.0",
@@ -243,9 +243,9 @@
   "full": "pbakaus/impeccable"
  },
  "JuliusBrussee/caveman": {
-  "stars": 127301,
+  "stars": 128955,
   "forks": 7454,
-  "pushed": "2026-12-16",
+  "pushed": "2026-12-22",
   "created": "2026-04-04",
   "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
   "lic": "Apache-2.0",
@@ -253,9 +253,9 @@
   "full": "JuliusBrussee/caveman"
  },
  "addyosmani/agent-skills": {
-  "stars": 125496,
+  "stars": 126924,
   "forks": 13084,
-  "pushed": "2026-12-03",
+  "pushed": "2026-12-22",
   "created": "2026-02-15",
   "desc": "Production-grade engineering skills for AI coding agents.",
   "lic": "MIT",
@@ -263,9 +263,9 @@
   "full": "addyosmani/agent-skills"
  },
  "thedotmack/claude-mem": {
-  "stars": 123253,
+  "stars": 124268,
   "forks": 10821,
-  "pushed": "2026-12-18",
+  "pushed": "2026-12-27",
   "created": "2025-08-31",
   "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
   "lic": "Apache-2.0",
@@ -273,9 +273,9 @@
   "full": "thedotmack/claude-mem"
  },
  "mvanhorn/last30days-skill": {
-  "stars": 85389,
+  "stars": 87939,
   "forks": 7722,
-  "pushed": "2026-12-18",
+  "pushed": "2026-12-21",
   "created": "2026-01-23",
   "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
   "lic": "MIT",
@@ -283,9 +283,9 @@
   "full": "mvanhorn/last30days-skill"
  },
  "blader/humanizer": {
-  "stars": 81864,
+  "stars": 84791,
   "forks": 6509,
-  "pushed": "2026-12-13",
+  "pushed": "2026-12-20",
   "created": "2026-01-18",
   "desc": "Agent skill that removes signs of AI-generated writing from text",
   "lic": "MIT",
@@ -293,9 +293,9 @@
   "full": "blader/humanizer"
  },
  "coreyhaines31/marketingskills": {
-  "stars": 66921,
+  "stars": 68719,
   "forks": 10005,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-21",
   "created": "2026-01-15",
   "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
   "lic": "MIT",
@@ -303,9 +303,9 @@
   "full": "coreyhaines31/marketingskills"
  },
  "cathrynlavery/diagram-design": {
-  "stars": 82708,
+  "stars": 84258,
   "forks": 5687,
-  "pushed": "2026-12-16",
+  "pushed": "2026-12-26",
   "created": "2026-04-16",
   "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
   "lic": "MIT",
@@ -313,9 +313,9 @@
   "full": "cathrynlavery/diagram-design"
  },
  "vercel-labs/agent-browser": {
-  "stars": 56470,
+  "stars": 56894,
   "forks": 3953,
-  "pushed": "2026-12-18",
+  "pushed": "2026-12-25",
   "created": "2026-01-11",
   "desc": "Browser automation CLI for AI agents",
   "lic": "Apache-2.0",
@@ -323,9 +323,9 @@
   "full": "vercel-labs/agent-browser"
  },
  "vercel-labs/skills": {
-  "stars": 44070,
+  "stars": 45280,
   "forks": 3969,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-23",
   "created": "2026-01-14",
   "desc": "The open agent skills tool - npx skills",
   "lic": "MIT",
@@ -333,9 +333,9 @@
   "full": "vercel-labs/skills"
  },
  "OthmanAdi/planning-with-files": {
-  "stars": 28651,
+  "stars": 28820,
   "forks": 2365,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-27",
   "created": "2026-01-03",
   "desc": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
   "lic": "MIT",
@@ -343,9 +343,9 @@
   "full": "OthmanAdi/planning-with-files"
  },
  "NVIDIA/SkillSpector": {
-  "stars": 29971,
+  "stars": 30794,
   "forks": 2734,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-18",
   "created": "2026-03-21",
   "desc": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
   "lic": "Apache-2.0",
@@ -353,7 +353,7 @@
   "full": "NVIDIA/SkillSpector"
  },
  "kepano/obsidian-skills": {
-  "stars": 59177,
+  "stars": 60042,
   "forks": 4106,
   "pushed": "2026-12-14",
   "created": "2026-01-02",
@@ -365,7 +365,7 @@
  "Imbad0202/academic-research-skills": {
   "stars": 61045,
   "forks": 4623,
-  "pushed": "2026-12-18",
+  "pushed": "2026-12-26",
   "created": "2026-02-26",
   "desc": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
   "lic": "NOASSERTION",
@@ -373,9 +373,9 @@
   "full": "Imbad0202/academic-research-skills"
  },
  "hugohe3/ppt-master": {
-  "stars": 85342,
+  "stars": 87127,
   "forks": 6576,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-27",
   "created": "2025-12-10",
   "desc": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
   "lic": "MIT",
@@ -383,7 +383,7 @@
   "full": "hugohe3/ppt-master"
  },
  "phuryn/pm-skills": {
-  "stars": 28822,
+  "stars": 29002,
   "forks": 2899,
   "pushed": "2026-11-08",
   "created": "2026-03-01",
@@ -393,9 +393,9 @@
   "full": "phuryn/pm-skills"
  },
  "tt-a1i/archify": {
-  "stars": 111885,
+  "stars": 114484,
   "forks": 7657,
-  "pushed": "2026-12-18",
+  "pushed": "2026-12-27",
   "created": "2026-04-15",
   "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
   "lic": "Apache-2.0",
@@ -405,7 +405,7 @@
  "microsoft/playwright-mcp": {
   "stars": 41178,
   "forks": 3633,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-25",
   "created": "2025-03-21",
   "desc": "Playwright MCP server",
   "lic": "Apache-2.0",
@@ -415,7 +415,7 @@
  "makenotion/notion-mcp-server": {
   "stars": 4754,
   "forks": 658,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-18",
   "created": "2025-03-10",
   "desc": "Official Notion MCP Server",
   "lic": "MIT",
@@ -425,7 +425,7 @@
  "github/github-mcp-server": {
   "stars": 35352,
   "forks": 5573,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-24",
   "created": "2025-03-04",
   "desc": "GitHub's official MCP Server",
   "lic": "MIT",
@@ -435,7 +435,7 @@
  "upstash/context7": {
   "stars": 66570,
   "forks": 3390,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-25",
   "created": "2025-03-26",
   "desc": "Context7 Platform -- Up-to-date docs for AI agents",
   "lic": "MIT",
@@ -453,7 +453,7 @@
   "full": "zarazhangrui/frontend-slides"
  },
  "ayghri/i-have-adhd": {
-  "stars": 66919,
+  "stars": 67900,
   "forks": 3957,
   "pushed": "2026-12-10",
   "created": "2026-05-13",
@@ -463,9 +463,9 @@
   "full": "ayghri/i-have-adhd"
  },
  "brianlee0113/hire-your-mck": {
-  "stars": 1558,
+  "stars": 2241,
   "forks": 220,
-  "pushed": "2026-11-30",
+  "pushed": "2026-12-20",
   "created": "2026-11-06",
   "desc": "Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source for every number — built by an ex-McKinsey consultant. Not affiliated with McKinsey & Company.",
   "lic": "MIT",
@@ -473,9 +473,9 @@
   "full": "brianlee0113/hire-your-mck"
  },
  "AgriciDaniel/claude-seo": {
-  "stars": 36137,
+  "stars": 37019,
   "forks": 4693,
-  "pushed": "2026-12-16",
+  "pushed": "2026-12-24",
   "created": "2026-02-07",
   "desc": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.",
   "lic": "MIT",
@@ -483,9 +483,9 @@
   "full": "AgriciDaniel/claude-seo"
  },
  "PopostAI/popost": {
-  "stars": 3723,
+  "stars": 11889,
   "forks": 347,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-27",
   "created": "2026-11-19",
   "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
   "lic": "NOASSERTION",
@@ -493,9 +493,9 @@
   "full": "PopostAI/popost"
  },
  "doorlessai/explainer-video": {
-  "stars": 3215,
+  "stars": 6874,
   "forks": 490,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-26",
   "created": "2026-12-06",
   "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
   "lic": "MIT",
@@ -503,7 +503,7 @@
   "full": "doorlessai/explainer-video"
  },
  "TubeLabHQ/youtube-research-skills": {
-  "stars": 1547,
+  "stars": 1846,
   "forks": 188,
   "pushed": "2026-12-16",
   "created": "2026-11-04",
@@ -513,13 +513,37 @@
   "full": "TubeLabHQ/youtube-research-skills"
  },
  "komako-workshop/stringers": {
-  "stars": 1550,
+  "stars": 2353,
   "forks": 118,
-  "pushed": "2026-12-17",
+  "pushed": "2026-12-21",
   "created": "2026-11-04",
   "desc": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
   "lic": "MIT",
   "archived": false,
   "full": "komako-workshop/stringers"
+ },
+ "Leonxlnx/cinetic": {
+  "stars": 13948,
+  "pushed": "2026-12-26",
+  "created": "2026-09-27",
+  "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+  "lic": "MIT",
+  "full": "Leonxlnx/cinetic"
+ },
+ "TiElixir/blender-anything": {
+  "stars": 2487,
+  "pushed": "2026-12-26",
+  "created": "2026-12-16",
+  "desc": "Rebuild a real scene in Blender from a phone video, at true scale.",
+  "lic": "MIT",
+  "full": "TiElixir/blender-anything"
+ },
+ "O2eg/prompt-and-agent-engineering": {
+  "stars": 1583,
+  "pushed": "2026-12-23",
+  "created": "2026-12-11",
+  "desc": "A practical guide to prompt engineering and agentic software development.",
+  "lic": "Apache-2.0",
+  "full": "O2eg/prompt-and-agent-engineering"
  }
 }
